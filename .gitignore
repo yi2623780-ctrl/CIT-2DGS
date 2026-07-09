@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+
+# Build artifacts
+build/
+dist/
+*.o
+*.obj
+*.dll
+*.lib
+*.exp
+
+# Training data, checkpoints, and outputs
+data/*
+!data/README.md
+output/*
+!output/README.md
+logs/
+runs/
+wandb/
+*.pth
+*.pt
+*.ckpt
+*.ply
+*.npz
+*.npy
+
+# Local editor and environment files
+.idea/
+.vscode/
+.env
+.venv/
+venv/
+*.log
+
+# Local manuscript and scratch artifacts
+paper_*/
+*_submission*/
+backup*/
+snapshot*/
+tmp*/
+_tmp*/
+
